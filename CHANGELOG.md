@@ -1,4 +1,45 @@
 
+## [v1.9.1](https://github.com/camalot/actions/releases/tag/v1.9.1) - 2026-12-21
+
+### ⚙️ MISCELLANEOUS TASKS
+
+
+#### _LINT_
+- Fix zizmor issue -[@camalot](https://github.com/camalot)
+
+
+#### _REPO_
+- Update spelling list -[@camalot](https://github.com/camalot)
+
+#### _GENERAL_
+
+
+## GitHub
+
+### 💛 Contributors
+
+
+- [@camalot](https://github.com/camalot)
+- [@github-actions[bot]](https://github.com/github-actions[bot])
+## 📈 Commit Statistics
+
+
+- `2` commits contributed to the release.
+- `25` days have passed between the first and last commit.
+- `2` commits parsed as conventional.
+- `0` linked issues detected in commits.
+- `25` days  have passed between releases.
+
+
+![Statistics](https://quickchart.io/chart?c={type:'bar',data:{labels:['Commits','Contributors','Days%20Between%20Commits','Conventional%20Commits','Referenced%20Links','Days%20Since%20Last%20Release'],datasets:[{label:'Release',data:[2,2,25,2,0,25]}]}})
+
+
+
+---
+
+
+**Full Changelog**: https://github.com/camalot/actions/compare/v1.9.0...v1.9.1
+
 ## [v1.9.0](https://github.com/camalot/actions/releases/tag/v1.9.0) - 2026-11-26
 
 ### 🚀 FEATURES
