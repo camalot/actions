@@ -31,7 +31,7 @@ jobs:
           persist-credentials: false
       - name: Determine next version
         id: get
-        uses: ./version/get
+        uses: $/version/get
         with:
           default_version: v1.0.0
           enable_pr_comment: 'true'

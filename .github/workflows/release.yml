@@ -35,7 +35,7 @@ jobs:
           persist-credentials: false
       - name: Determine next version
         id: get
-        uses: ./version/get
+        uses: $/version/get
         with:
           default_version: v1.0.0
           fail_on_default: true
@@ -73,7 +73,7 @@ jobs:
           chmod +x builds/docker/prepare-build.sh
 
       - name: Lint Codebase
-        uses: ./smells/lint
+        uses: $/smells/lint
         with:
           # Cannot use the default GITHUB_TOKEN as it cannot read from other repositories
           token: ${{ github.token }}
@@ -194,7 +194,7 @@ jobs:
           fetch-depth: 0
           persist-credentials: false
       - name: Dr. Jekyll Build
-        uses: ./docs/drjekyll
+        uses: $/docs/drjekyll
         with:
           input_dir: ./_docs
           output_dir: ./_site

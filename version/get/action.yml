@@ -97,12 +97,18 @@ runs:
       with:
         node-version: 'latest'
 
-    - name: Install dependencies
-      shell: bash
-      run: |
-        npm install --global git-cliff
+    - name: Install git-cliff
+      uses: camalot/xget-action@v1
+      with:
+        package: orhun/git-cliff
+        ignore: |
+          .sig
+          .sha512
+          .deb
+          .rpm
+          -musl.
 
-    - name: Install xget
+    - name: Install svu
       uses: camalot/xget-action@v1
       with:
         package: caarlos0/svu
