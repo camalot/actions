@@ -69,7 +69,7 @@ runs:
         INPUT_DEFAULT_BRANCH: ${{ inputs.default_branch }}
 
     - name: Super-Linter
-      uses: super-linter/super-linter/slim@v8
+      uses: super-linter/super-linter/slim@v9
       env:
         GITHUB_TOKEN: ${{ inputs.token || env.GITHUB_TOKEN }}
         # Allow ShellCheck to follow sourced files (match local shellcheck -x behavior)
