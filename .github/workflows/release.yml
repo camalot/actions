@@ -165,7 +165,7 @@ jobs:
           fetch-depth: 0
           persist-credentials: false
       - name: Tag, changelog, and GitHub Release
-        uses: ./version/release
+        uses: $/version/release
         with:
           tag_major: ${{ needs.version.outputs.tag_major }}
           tag_major_minor: ${{ needs.version.outputs.tag_major_minor }}
