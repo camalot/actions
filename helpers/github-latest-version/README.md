@@ -40,7 +40,7 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - id: version
-        uses: camalot/actions/helpers/github-latest-version@v1
+        uses: camalot/actions/helpers/github-latest-version@v1.9.1
         with:
           organization: mikefarah
           repository: yq
@@ -58,7 +58,7 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - id: yq-version
-        uses: camalot/actions/helpers/github-latest-version@v1
+        uses: camalot/actions/helpers/github-latest-version@v1.9.1
         with:
           organization: mikefarah
           repository: yq
@@ -74,7 +74,7 @@ jobs:
 
 ```yaml
       - id: version
-        uses: camalot/actions/helpers/github-latest-version@v1
+        uses: camalot/actions/helpers/github-latest-version@v1.9.1
         with:
           organization: my-org
           repository: my-private-repo

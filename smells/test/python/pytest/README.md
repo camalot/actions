@@ -43,7 +43,7 @@ jobs:
   test:
     runs-on: ubuntu-latest
     steps:
-      - uses: camalot/actions/smells/test/python/pytest@v1
+      - uses: camalot/actions/smells/test/python/pytest@v1.9.1
 ```
 
 ---
@@ -57,7 +57,7 @@ jobs:
     permissions:
       pull-requests: write
     steps:
-      - uses: camalot/actions/smells/test/python/pytest@v1
+      - uses: camalot/actions/smells/test/python/pytest@v1.9.1
         with:
           token: ${{ secrets.GITHUB_TOKEN }}
 ```
@@ -73,11 +73,11 @@ jobs:
     permissions:
       pull-requests: write
     steps:
-      - uses: camalot/actions/smells/lint@v1
+      - uses: camalot/actions/smells/lint@v1.9.1
         with:
           token: ${{ secrets.GITHUB_TOKEN }}
 
-      - uses: camalot/actions/smells/test/python/pytest@v1
+      - uses: camalot/actions/smells/test/python/pytest@v1.9.1
         with:
           token: ${{ secrets.GITHUB_TOKEN }}
 ```

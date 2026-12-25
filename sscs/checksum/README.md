@@ -52,7 +52,7 @@ jobs:
         run: ./build.sh # produces files under dist/
 
       - id: checksum
-        uses: camalot/actions/sscs/checksum@v1
+        uses: camalot/actions/sscs/checksum@v1.9.1
         with:
           assets: 'dist/*'
 
@@ -64,7 +64,7 @@ jobs:
 ### Multiple glob patterns
 
 ```yaml
-      - uses: camalot/actions/sscs/checksum@v1
+      - uses: camalot/actions/sscs/checksum@v1.9.1
         with:
           assets: |
             dist/*.zip
@@ -76,7 +76,7 @@ jobs:
 ### Use a different algorithm
 
 ```yaml
-      - uses: camalot/actions/sscs/checksum@v1
+      - uses: camalot/actions/sscs/checksum@v1.9.1
         with:
           assets: 'dist/*'
           algorithm: 'sha512'
@@ -111,7 +111,7 @@ jobs:
       contents: write
     steps:
       - id: checksum
-        uses: camalot/actions/sscs/checksum@v1
+        uses: camalot/actions/sscs/checksum@v1.9.1
         with:
           assets: '' # no local assets in this job — everything comes from artifacts
           download-artifacts: 'true'
@@ -128,7 +128,7 @@ jobs:
 ### Filter which workflow run artifacts get downloaded
 
 ```yaml
-      - uses: camalot/actions/sscs/checksum@v1
+      - uses: camalot/actions/sscs/checksum@v1.9.1
         with:
           download-artifacts: 'true'
           artifact-pattern: 'app-*'

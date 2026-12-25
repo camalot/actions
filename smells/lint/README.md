@@ -66,7 +66,7 @@ jobs:
       contents: read
       pull-requests: write
     steps:
-      - uses: camalot/actions/smells/lint@v1
+      - uses: camalot/actions/smells/lint@v1.9.1
 ```
 
 ---
@@ -74,7 +74,7 @@ jobs:
 ### Lint against a different default branch
 
 ```yaml
-      - uses: camalot/actions/smells/lint@v1
+      - uses: camalot/actions/smells/lint@v1.9.1
         with:
           default_branch: main
 ```
@@ -84,7 +84,7 @@ jobs:
 ### Validate the entire codebase (e.g. on push to main)
 
 ```yaml
-      - uses: camalot/actions/smells/lint@v1
+      - uses: camalot/actions/smells/lint@v1.9.1
         with:
           validate_all_codebase: 'true'
 ```
@@ -96,7 +96,7 @@ jobs:
 Variables in the `.env` file take precedence over the matching inputs.
 
 ```yaml
-      - uses: camalot/actions/smells/lint@v1
+      - uses: camalot/actions/smells/lint@v1.9.1
         with:
           super_linter_env_file: .github/linters/super-linter.env
 ```
@@ -118,7 +118,7 @@ VALIDATE_ALL_CODEBASE=false
 ### Exclude additional paths from linting
 
 ```yaml
-      - uses: camalot/actions/smells/lint@v1
+      - uses: camalot/actions/smells/lint@v1.9.1
         with:
           filter_regex_exclude: '(\.devcontainer|\.github/linters|docs|\.vscode|generated)/|.*/output/|CHANGELOG\.md'
 ```
@@ -128,7 +128,7 @@ VALIDATE_ALL_CODEBASE=false
 ### Keep stale comments (disable auto-delete)
 
 ```yaml
-      - uses: camalot/actions/smells/lint@v1
+      - uses: camalot/actions/smells/lint@v1.9.1
         with:
           delete_previous_comment: 'false'
 ```

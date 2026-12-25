@@ -74,7 +74,7 @@ runs:
         echo "output-file=${OUTPUT_FILE:-sbom.json}" >> "$GITHUB_OUTPUT"
 
     - name: Run Syft
-      uses: anchore/sbom-action@v0
+      uses: anchore/sbom-action@v0.24.4
       with:
         path: ${{ inputs.path }}
         file: ${{ inputs.file }}

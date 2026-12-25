@@ -5,7 +5,7 @@ Generates a Software Bill of Materials (SBOM) using [Syft](https://github.com/an
 ## How It Works
 
 1. Resolves the effective output file: uses `output-file` if set, otherwise defaults to `sbom.json`
-2. Runs [`anchore/sbom-action@v0`](https://github.com/anchore/sbom-action), passing through `path` / `file` / `image` and the rest of the inputs unchanged. The underlying action scans with Syft and picks the scan target using `image` > `file` > `path` precedence, so it's safe to leave `path` at its default even when scanning an image or file
+2. Runs [`anchore/sbom-action@v0.24.4`](https://github.com/anchore/sbom-action), passing through `path` / `file` / `image` and the rest of the inputs unchanged. The underlying action scans with Syft and picks the scan target using `image` > `file` > `path` precedence, so it's safe to leave `path` at its default even when scanning an image or file
 3. By default, also uploads the SBOM as a workflow artifact, and as a release asset if the workflow is running during a GitHub release
 
 ## Requirements
@@ -62,7 +62,7 @@ jobs:
       - uses: actions/checkout@v4
 
       - id: sbom
-        uses: camalot/actions/sscs/sbom@v1
+        uses: camalot/actions/sscs/sbom@v1.9.1
 
       - run: echo "SBOM written to ${{ steps.sbom.outputs.sbom-file }}"
 ```
@@ -72,7 +72,7 @@ jobs:
 ### Scan a specific directory
 
 ```yaml
-      - uses: camalot/actions/sscs/sbom@v1
+      - uses: camalot/actions/sscs/sbom@v1.9.1
         with:
           path: ./build/
 ```
@@ -82,13 +82,13 @@ jobs:
 ### Scan a container image
 
 ```yaml
-      - uses: camalot/actions/sscs/sbom@v1
+      - uses: camalot/actions/sscs/sbom@v1.9.1.9.1
         with:
           image: ghcr.io/example/image_name:tag
 ```
 
 ```yaml
-      - uses: camalot/actions/sscs/sbom@v1
+      - uses: camalot/actions/sscs/sbom@v1.9.1
         with:
           image: my-registry.com/my/image
           registry-username: mr_awesome
@@ -100,7 +100,7 @@ jobs:
 ### Scan a single file or archive
 
 ```yaml
-      - uses: camalot/actions/sscs/sbom@v1
+      - uses: camalot/actions/sscs/sbom@v1.9.1
         with:
           file: ./dist/app.tar.gz
 ```
@@ -110,7 +110,7 @@ jobs:
 ### Use CycloneDX format
 
 ```yaml
-      - uses: camalot/actions/sscs/sbom@v1
+      - uses: camalot/actions/sscs/sbom@v1.9.1
         with:
           format: cyclonedx-json
 ```
@@ -121,12 +121,12 @@ jobs:
 
 ```yaml
       - id: sbom
-        uses: camalot/actions/sscs/sbom@v1
+        uses: camalot/actions/sscs/sbom@v1.9.1
         with:
           path: ./dist/
 
       - id: checksum
-        uses: camalot/actions/sscs/checksum@v1
+        uses: camalot/actions/sscs/checksum@v1.9.1
         with:
           assets: |
             dist/*
@@ -148,7 +148,7 @@ jobs:
       contents: write
       actions: read
     steps:
-      - uses: camalot/actions/sscs/sbom@v1
+      - uses: camalot/actions/sscs/sbom@v1.9.1
         with:
           image: ghcr.io/example/${{ matrix.image }}:latest
           artifact-name: sbom-${{ matrix.image }}

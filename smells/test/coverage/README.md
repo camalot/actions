@@ -69,9 +69,9 @@ jobs:
   test:
     runs-on: ubuntu-latest
     steps:
-      - uses: camalot/actions/smells/test/python/pytest@v1
+      - uses: camalot/actions/smells/test/python/pytest@v1.9.1
 
-      - uses: camalot/actions/smells/test/coverage@v1
+      - uses: camalot/actions/smells/test/coverage@v1.9.1.9.1.9.1.9.1
         if: always()
 ```
 
@@ -91,7 +91,7 @@ jobs:
             --junit-xml=build/test/junit.xml \
             --json-report --json-report-file=build/test/.report.json
 
-      - uses: camalot/actions/smells/test/coverage@v1
+      - uses: camalot/actions/smells/test/coverage@v1.9.1
         if: always()
         with:
           lcov-file: build/coverage/lcov.info
@@ -111,7 +111,7 @@ jobs:
       - name: Run tests
         run: go test -coverprofile=coverage.out ./...
 
-      - uses: camalot/actions/smells/test/coverage@v1
+      - uses: camalot/actions/smells/test/coverage@v1.9.1
         if: always()
         with:
           go-cover-file: coverage.out
@@ -135,7 +135,7 @@ jobs:
       matrix:
         os: [ubuntu-latest, windows-latest]
     steps:
-      - uses: camalot/actions/smells/test/coverage@v1
+      - uses: camalot/actions/smells/test/coverage@v1.9.1
         if: always()
         with:
           title: ${{ matrix.os }}
@@ -152,9 +152,9 @@ jobs:
     permissions:
       pull-requests: write
     steps:
-      - uses: camalot/actions/smells/test/python/pytest@v1
+      - uses: camalot/actions/smells/test/python/pytest@v1.9.1
 
-      - uses: camalot/actions/smells/test/coverage@v1
+      - uses: camalot/actions/smells/test/coverage@v1.9.1
         if: always()
         with:
           token: ${{ secrets.GITHUB_TOKEN }}
@@ -171,13 +171,13 @@ jobs:
     permissions:
       pull-requests: write
     steps:
-      - uses: camalot/actions/smells/lint@v1
+      - uses: camalot/actions/smells/lint@v1.9.1
         with:
           token: ${{ secrets.GITHUB_TOKEN }}
 
-      - uses: camalot/actions/smells/test/python/pytest@v1
+      - uses: camalot/actions/smells/test/python/pytest@v1.9.1
 
-      - uses: camalot/actions/smells/test/coverage@v1
+      - uses: camalot/actions/smells/test/coverage@v1.9.1
         if: always()
         with:
           token: ${{ secrets.GITHUB_TOKEN }}

@@ -113,9 +113,9 @@ jobs:
       contents: write
     steps:
       - id: version
-        uses: camalot/actions/version/get@v1
+        uses: camalot/actions/version/get@v1.9.1
 
-      - uses: camalot/actions/version/release@v1
+      - uses: camalot/actions/version/release@v1.9.1
         with:
           tag_major:             {% raw %}${{ steps.version.outputs.tag_major }}{% endraw %}
           tag_major_minor:       {% raw %}${{ steps.version.outputs.tag_major_minor }}{% endraw %}
@@ -127,7 +127,7 @@ jobs:
 ### Create a prerelease
 
 ```yaml
-      - uses: camalot/actions/version/release@v1
+      - uses: camalot/actions/version/release@v1.9.1
         with:
           tag_major:             {% raw %}${{ steps.version.outputs.tag_major }}{% endraw %}
           tag_major_minor:       {% raw %}${{ steps.version.outputs.tag_major_minor }}{% endraw %}
@@ -140,7 +140,7 @@ jobs:
 ### Create a draft release for review before publishing
 
 ```yaml
-      - uses: camalot/actions/version/release@v1
+      - uses: camalot/actions/version/release@v1.9.1
         with:
           tag_major:             {% raw %}${{ steps.version.outputs.tag_major }}{% endraw %}
           tag_major_minor:       {% raw %}${{ steps.version.outputs.tag_major_minor }}{% endraw %}
@@ -153,7 +153,7 @@ jobs:
 ### Use a custom changelog path and git author
 
 ```yaml
-      - uses: camalot/actions/version/release@v1
+      - uses: camalot/actions/version/release@v1.9.1
         with:
           tag_major:             {% raw %}${{ steps.version.outputs.tag_major }}{% endraw %}
           tag_major_minor:       {% raw %}${{ steps.version.outputs.tag_major_minor }}{% endraw %}
@@ -177,7 +177,7 @@ jobs:
       tag_major_minor_patch: {% raw %}${{ steps.v.outputs.tag_major_minor_patch }}{% endraw %}
     steps:
       - id: v
-        uses: camalot/actions/version/get@v1
+        uses: camalot/actions/version/get@v1.9.1
 
   release:
     needs: version
@@ -185,7 +185,7 @@ jobs:
     permissions:
       contents: write
     steps:
-      - uses: camalot/actions/version/release@v1
+      - uses: camalot/actions/version/release@v1.9.1
         with:
           tag_major:             {% raw %}${{ needs.version.outputs.tag_major }}{% endraw %}
           tag_major_minor:       {% raw %}${{ needs.version.outputs.tag_major_minor }}{% endraw %}
@@ -198,7 +198,7 @@ jobs:
 
 ```yaml
       - id: release
-        uses: camalot/actions/version/release@v1
+        uses: camalot/actions/version/release@v1.9.1
         with:
           tag_major:             {% raw %}${{ steps.version.outputs.tag_major }}{% endraw %}
           tag_major_minor:       {% raw %}${{ steps.version.outputs.tag_major_minor }}{% endraw %}

@@ -74,7 +74,7 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - id: version
-        uses: camalot/actions/version/get@v1
+        uses: camalot/actions/version/get@v1.9.1
 
       - run: echo "Next version is ${{ steps.version.outputs.next_version }}"
 ```
@@ -95,19 +95,19 @@ jobs:
           fetch-depth: 0
 
       - id: client-version
-        uses: camalot/actions/version/get@v1
+        uses: camalot/actions/version/get@v1.9.1
         with:
           default_version: v0.1.0
           tag_prefix: v
 
       - id: gateway-version
-        uses: camalot/actions/version/get@v1
+        uses: camalot/actions/version/get@v1.9.1
         with:
           default_version: gateway-v0.1.0
           tag_prefix: gateway-v
 
       - id: website-version
-        uses: camalot/actions/version/get@v1
+        uses: camalot/actions/version/get@v1.9.1
         with:
           default_version: website-v0.1.0
           tag_prefix: website-v
@@ -131,7 +131,7 @@ jobs:
           fetch-depth: 0
 
       - id: version
-        uses: camalot/actions/version/get@v1
+        uses: camalot/actions/version/get@v1.9.1
         with:
           default_version: 'v1.0.0'
           fail_on_default: 'true'
@@ -155,7 +155,7 @@ jobs:
           fetch-depth: 0
 
       - id: version
-        uses: camalot/actions/version/get@v1
+        uses: camalot/actions/version/get@v1.9.1
         with:
           fail_on_same_version: 'false'
 
@@ -180,7 +180,7 @@ jobs:
           fetch-depth: 0
 
       - id: version
-        uses: camalot/actions/version/get@v1
+        uses: camalot/actions/version/get@v1.9.1
         with:
           enable_pr_comment: 'true'
 
@@ -204,7 +204,7 @@ jobs:
           fetch-depth: 0
 
       - id: version
-        uses: camalot/actions/version/get@v1
+        uses: camalot/actions/version/get@v1.9.1
 ```
 
 ---
@@ -217,7 +217,7 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - id: version
-        uses: camalot/actions/version/get@v1
+        uses: camalot/actions/version/get@v1.9.1
         with:
           default_version: 'v1.0.0'
 
@@ -234,7 +234,7 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - id: version
-        uses: camalot/actions/version/get@v1
+        uses: camalot/actions/version/get@v1.9.1
 
       - name: Create and push tag
         run: |
@@ -256,7 +256,7 @@ jobs:
       tag: ${{ steps.version.outputs.tag_major_minor_patch }}
     steps:
       - id: version
-        uses: camalot/actions/version/get@v1
+        uses: camalot/actions/version/get@v1.9.1
 
   build:
     needs: version
@@ -285,7 +285,7 @@ jobs:
           fetch-depth: 0
 
       - id: version
-        uses: camalot/actions/version/get@v1
+        uses: camalot/actions/version/get@v1.9.1
 
       - run: echo "Next version is ${{ steps.version.outputs.tag_major_minor_patch }}"
 ```
@@ -302,7 +302,7 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - id: version
-        uses: camalot/actions/version/get@v1
+        uses: camalot/actions/version/get@v1.9.1
 
       - name: Build and push image
         run: |

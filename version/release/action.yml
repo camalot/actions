@@ -96,7 +96,7 @@ runs:
         node-version: 'latest'
 
     - name: Install git-cliff
-      uses: camalot/xget-action@v1
+      uses: camalot/xget-action@v1.4.2
       with:
         package: orhun/git-cliff
         ignore: |

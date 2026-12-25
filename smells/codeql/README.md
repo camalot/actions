@@ -58,13 +58,13 @@ jobs:
         - language: javascript
           build-mode: none
     steps:
-    - uses: actions/checkout@v7
+    - uses: actions/checkout@v7.0.1
       with:
         fetch-depth: 0
         persist-credentials: false
 
     - name: CodeQL Analysis ${{ matrix.language }}
-      uses: camalot/actions/smells/codeql@v1
+      uses: camalot/actions/smells/codeql@v1.9.1
       with:
         language: ${{ matrix.language }}
         build-mode: ${{ matrix.build-mode }}

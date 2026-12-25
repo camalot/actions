@@ -57,7 +57,7 @@ runs:
         TEST_JUNIT_FILE: ${{ inputs.junit-file }}
 
     - name: Generate Test & Coverage Reports
-      uses: camalot/actions/smells/test/coverage@v1
+      uses: camalot/actions/smells/test/coverage@v1.9.1
       with:
         token: ${{ inputs.token }}
         lcov-file: ${{ inputs.lcov-file }}
