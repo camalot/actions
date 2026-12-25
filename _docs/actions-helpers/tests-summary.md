@@ -222,7 +222,7 @@ pip install "pytest-cov>=4.1" "pytest-json-report>=1.5"
 
 - name: Post or update PR comment
   if: github.event_name == 'pull_request'
-  uses: peter-evans/create-or-update-comment@v5
+  uses: peter-evans/create-or-update-comment@v5.0.0
   with:
     comment-id: ${{ steps.find_comment.outputs.comment-id }}
     issue-number: ${{ github.event.pull_request.number }}

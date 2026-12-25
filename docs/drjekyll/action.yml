@@ -22,7 +22,7 @@ runs:
   steps:
     - name: Setup Pages
       id: pages
-      uses: actions/configure-pages@v6
+      uses: actions/configure-pages@v6.0.0
       env:
         token: ${{ inputs.token }}
 
@@ -40,13 +40,13 @@ runs:
 
     - name: Upload artifact
       if: "${{ !env.ACT }}"
-      uses: actions/upload-pages-artifact@v5
+      uses: actions/upload-pages-artifact@v5.0.1
       env:
         GITHUB_TOKEN: ${{ inputs.token }}
 
     - name: Deploy to GitHub Pages
       if: ${{ !env.ACT }}
       id: deployment
-      uses: actions/deploy-pages@v5
+      uses: actions/deploy-pages@v5.0.1
       env:
         GITHUB_TOKEN: ${{ inputs.token }}
