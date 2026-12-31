@@ -28,7 +28,7 @@ runs:
 
     - name: Dr. Jekyll Build
       # zizmor: ignore[ref-confusion]
-      uses: camalot/drjekyll-action@v1
+      uses: camalot/drjekyll-action@v1.0.0
       env:
         JEKYLL_ENV: ${{ inputs.jekyll_env }}
         GITHUB_TOKEN: ${{ inputs.token }}

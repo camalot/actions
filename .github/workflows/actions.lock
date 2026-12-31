@@ -15,7 +15,7 @@ workflows:
         - 'actions/deploy-pages@v5.0.1'
         - 'actions/setup-node@v7.2.0'
         - 'actions/upload-pages-artifact@v5.0.1'
-        - 'camalot/drjekyll-action@v1'
+        - 'camalot/drjekyll-action@v1.0.0'
         - 'camalot/xget-action@v1.4.2'
         - 'peter-evans/create-or-update-comment@v5.0.0'
         - 'peter-evans/find-comment@v4.0.0'
@@ -53,9 +53,9 @@ dependencies:
         repo_id: 496012378
         uses:
             - 'actions/upload-artifact@043fb46d1a93c77aae656e7c1c64a875d1fc6a0a'
-    'camalot/drjekyll-action@v1':
-        ref: 'v1'
-        commit: 'sha1-fa6d92dcdb32275f5a7f79ae8f6a8aee2c2f34a2'
+    'camalot/drjekyll-action@v1.0.0':
+        ref: 'v1.0.0'
+        commit: 'sha1-9b5b960347356f1d24e46f32fd98da8cb554ea42'
         owner_id: 171452
         repo_id: 1235102588
     'camalot/xget-action@v1.4.2':
